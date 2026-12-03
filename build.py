@@ -308,6 +308,7 @@ pages = []
 # HOME
 home_faq = [
  ("What appliances does Fixed by Perri repair?","Refrigerators and freezers, washers, dryers, dishwashers, ovens, ranges and cooktops, and over-the-range and built-in microwaves."),
+ ("Do you repair TVs?","No. Fixed by Perri does not repair TVs or other electronics. We focus on household appliances: refrigerators and freezers, washers, dryers, dishwashers, ovens, ranges and cooktops, and microwaves."),
  ("What areas do you serve?","Florence, Coolidge, Casa Grande and Maricopa, Arizona. If you're nearby and not sure, give us a call."),
  ("Will I know the price before the repair?","Yes. Perri diagnoses the problem and gives you an upfront estimate before starting any work. No hidden fees or surprises."),
  ("Which brands do you work on?","Most major brands, including Samsung, LG, Whirlpool, GE and Bosch."),
@@ -389,6 +390,7 @@ hub = page_hero([("Home","/"),("Services","/services/")], "Our services", "Appli
   "In-home repair for refrigerators, washers, dryers, dishwashers, ovens and ranges, and microwaves across Florence, Coolidge, Casa Grande and Maricopa.", dark=True) + f'''
 <section><div class="wrap">{service_cards()}
 <div class="note" style="margin-top:36px"><b>Brands we work on</b><p>Most major brands, including {", ".join(BRANDS[:-1])} and {BRANDS[-1]}, in both gas and electric models. Don't see your brand? Call and ask.</p></div>
+<div class="note" style="margin-top:16px"><b>What we don't repair</b><p>Fixed by Perri does not repair TVs or other electronics. We work on household appliances only.</p></div>
 </div></section>
 <section class="band-white"><div class="wrap"><div class="sec-head"><span class="eyebrow">Where we work</span><h2>Serving Pinal County, Arizona</h2><p class="lede">In-home repair in Florence, Coolidge, Casa Grande and Maricopa.</p></div>{GENERAL_MAP()}<div style="margin-top:24px">{area_tiles()}</div></div></section>
 <section class="band-ink"><div class="wrap"><div class="sec-head"><span class="eyebrow" style="color:var(--amber)">How it works</span><h2>From "it's broken" to fixed</h2></div>{STEPS}</div></section>
@@ -455,6 +457,7 @@ for a in AREAS:
     n = a["name"]
     faqs = [
      (f"Do you offer appliance repair in {n}, AZ?", f"Yes. Fixed by Perri provides in-home repair for refrigerators, washers, dryers, dishwashers, ovens, ranges and microwaves throughout {n}."),
+     ("Do you repair TVs?","No. Fixed by Perri does not repair TVs or other electronics. We focus on household appliances: refrigerators and freezers, washers, dryers, dishwashers, ovens, ranges and cooktops, and microwaves."),
      (f"Which ZIP codes in {n} do you cover?", f"We serve {n} ZIP codes {', '.join(a['zips'])}. If you're on the edge of town, call and we'll confirm."),
      ("Will I get a price before the repair?","Yes. Perri diagnoses the problem and gives you an upfront estimate before any work begins."),
     ]
